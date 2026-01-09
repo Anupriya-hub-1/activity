@@ -1,0 +1,7 @@
+print("Let's print some keywords in python")
+print("5 keywords in python:")
+print("1.True")
+print("2.False")
+print("3.And")
+print("4.Or")
+print("5.Not")
